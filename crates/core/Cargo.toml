@@ -1,0 +1,15 @@
+[package]
+name = "localshare-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+tokio.workspace = true
+thiserror.workspace = true
+blake3.workspace = true
+axum.workspace = true
+tokio-util.workspace = true
+futures-util.workspace = true
+rand.workspace = true
+serde.workspace = true

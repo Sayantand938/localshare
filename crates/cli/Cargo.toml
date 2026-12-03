@@ -1,0 +1,17 @@
+[package]
+name = "localshare"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "localshare"
+path = "src/main.rs"
+
+[dependencies]
+localshare-core.workspace = true
+tokio.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+indicatif.workspace = true
+qrcode.workspace = true
